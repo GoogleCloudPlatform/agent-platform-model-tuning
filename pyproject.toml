@@ -56,7 +56,7 @@ test = [
 # through requests+google-auth (which google-cloud-storage uses for
 # GCS reads under tools/backfill_metrics_to_vertex.py).
 vertex_logger = [
-    "pyopenssl<26",
+    "pyopenssl<27",
 ]
 # Weights & Biases logger backend for utils/logger.py.
 # Only needed when passing setup_logging(..., wandb_project=<name>);
